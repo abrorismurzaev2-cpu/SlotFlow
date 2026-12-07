@@ -1,0 +1,5 @@
+-- SlotFlow Core Schema (see repo for full version applied to Supabase)
+-- Tables: clinics, patients, appointments, waitlist_entries, reminder_jobs,
+-- message_log, action_log, recovered_slots
+-- Views: v_upcoming_reminders, v_active_waitlist
+-- Already applied to Supabase project nmpzqzrnicjjqlmdngrj
