@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# next
+.next/
+out/
+build/
+dist/
+
+# env & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+
+# debug / ide
+.DS_Store
+*.log
+.idea/
+.vscode/
+.grok/
+
+# n8n local data
+.n8n/
+
+# misc
+coverage/
+.turbo/
